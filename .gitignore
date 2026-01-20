@@ -27,3 +27,6 @@ Thumbs.db
 # Spotify API credentials
 .spotify_cache
 access_token.json
+
+# Video files
+*.mp4
